@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0C">
+  <meta name="description" content="MATA. — Pablo Mata, diseñador multidisciplinar. 3D, marketing, edición de imagen y vídeo, campañas, rebranding y editorial.">
+  <title>MATA. — Pablo Mata · Diseñador multidisciplinar</title>
+
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain">
+
+  <!-- ============ CURSOR PERSONALIZADO ============ -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"></div></div>
+
+  <!-- ============ CABECERA ============ -->
+  <header class="header">
+    <div class="header__fade"></div>
+    <div class="header__inner">
+      <a href="#hero" class="logo" data-scroll="#hero">
+        <img src="img/logo.png" alt="MATA." width="38" height="30">
+        <span>MATA<i>.</i></span>
+      </a>
+      <nav class="nav">
+        <button class="link-sweep" data-scroll="#about">Perfil</button>
+        <button class="link-sweep" data-scroll="#proyectos">Proyectos</button>
+        <button class="link-sweep" data-scroll="#contact">Contacto</button>
+      </nav>
+      <!-- Música de fondo: el botón la activa / silencia -->
+      <button id="musicBtn" class="music-btn" type="button" aria-label="Activar música" aria-pressed="false" title="Música de fondo">
+        <span class="music-btn__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <svg class="music-btn__on" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        <svg class="music-btn__off" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
+      </button>
+      <audio id="bgMusic" src="audio/ambient.mp3" loop preload="auto"></audio>
+    </div>
+  </header>
+
+  <!-- ============ RAIL LATERAL (puntos de proyectos) ============ -->
+  <div class="side-rail" id="sideRail">
+    <div class="side-rail__pill"></div>
+  </div>
+
+  <!-- ============ BOTÓN FIJO DE CONTACTO ============ -->
+  <button class="fixed-cta" data-scroll="#contact">
+    <span class="ping"><span class="ping__wave"></span><span class="ping__dot"></span></span>
+    Contacto
+  </button>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="hero__art" aria-hidden="true">
+        <div class="hero__img hero__img--a" data-depth="12">
+          <img class="project-img" src="img/hero-1.jpg" alt="Lata de Nestea Limón — packaging" draggable="false">
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--muted reveal">Pablo Mata — Portfolio · 2026</p>
+
+        <h1 class="display hero__title">
+          <span class="line"><span class="line__in">DISEÑO</span></span>
+          <span class="line"><span class="line__in">MULTI—</span></span>
+          <span class="line"><span class="line__in">DISCIPLINAR<i>.</i></span></span>
+        </h1>
+
+        <p class="slogan reveal">Mata lo genérico<i>.</i></p>
+
+        <div class="hero__bottom">
+          <p class="hero__sub reveal">Un único criterio visual aplicado a UX/UI, diseño web y SEO, rebranding, imagen y vídeo, editorial, campañas y 3D.</p>
+          <div class="hero__ctas reveal">
+            <button class="btn btn--solid" data-scroll="#proyectos">Ver proyectos <span class="arrow-down">↓</span></button>
+            <button class="btn btn--ghost spec-btn" data-scroll="#contact">
+              <span class="spec-btn__label">Contacto</span>
+              <span class="spec-ring" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+
+        <p class="available available--mobile">
+          <span class="ping ping--accent"><span class="ping__wave"></span><span class="ping__dot"></span></span>
+          Disponible para nuevos proyectos
+        </p>
+      </div>
+
+      <!-- Imágenes en móvil -->
+      <div class="hero__mobile-imgs">
+        <img class="project-img" src="img/hero-1.jpg" alt="Lata de Nestea Limón — packaging" draggable="false">
+      </div>
+
+      <div class="hero__footer">
+        <div class="available">
+          <span class="ping ping--accent"><span class="ping__wave"></span><span class="ping__dot"></span></span>
+          Disponible para nuevos proyectos
+        </div>
+        <span class="scroll-hint">Scroll ↓</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <section class="marquee">
+      <div class="marquee__track">
+        <ul class="marquee__list">
+          <li><span>UX/UI</span><i></i></li>
+          <li><span>Diseño web</span><i></i></li>
+          <li><span>Rebranding</span><i></i></li>
+          <li><span>Imagen y vídeo</span><i></i></li>
+          <li><span>Editorial</span><i></i></li>
+          <li><span>Campañas</span><i></i></li>
+          <li><span>3D y Motion</span><i></i></li>
+          <li><span>SEO</span><i></i></li>
+        </ul>
+        <!-- Segunda copia: hace que el bucle sea infinito. No la borres. -->
+        <ul class="marquee__list" aria-hidden="true">
+          <li><span>UX/UI</span><i></i></li>
+          <li><span>Diseño web</span><i></i></li>
+          <li><span>Rebranding</span><i></i></li>
+          <li><span>Imagen y vídeo</span><i></i></li>
+          <li><span>Editorial</span><i></i></li>
+          <li><span>Campañas</span><i></i></li>
+          <li><span>3D y Motion</span><i></i></li>
+          <li><span>SEO</span><i></i></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PERFIL ============ -->
+    <section id="about" class="section about">
+      <div class="about__grid">
+        <div class="reveal about__label">
+          <p class="eyebrow">01 · Perfil</p>
+        </div>
+        <div class="about__main">
+          <h2 class="display h2 about__title">
+            <span class="mask"><span class="mask__in">Un diseñador, muchas disciplinas.</span></span>
+          </h2>
+          <p class="lead reveal">Soy Pablo Mata, diseñador multidisciplinar. Trabajo con estudios, marcas y agencias que necesitan un criterio visual consistente desde el primer boceto hasta el último post: concepto, producción y acabado, sin depender de un solo formato.</p>
+
+          <dl class="stats reveal">
+            <div><dt>03<i>.</i></dt><dd>Años de experiencia</dd></div>
+            <div><dt>20+<i>.</i></dt><dd>Herramientas</dd></div>
+            <div><dt>07<i>.</i></dt><dd>Disciplinas</dd></div>
+            <div><dt>1.200+<i>.</i></dt><dd>Fichas de curso gestionadas</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAPACIDADES ============ -->
+    <section id="capacidades" class="section caps">
+      <p class="eyebrow">02 · Capacidades</p>
+      <h2 class="display h2 caps__title">
+        <span class="mask"><span class="mask__in">Qué puedo hacer por tu equipo</span></span>
+      </h2>
+
+      <div class="caps__grid">
+
+        <!-- Cada tarjeta: .span-2 (estrecha) o .span-3 (ancha) -->
+        <article class="cap span-3 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg>
+          <h3>UX/UI</h3>
+          <p>Investigación, wireframes y prototipos interactivos. Interfaces claras y listas para desarrollo.</p>
+          <p class="cap__tools">Figma · Prototipado · Design System</p>
+        </article>
+
+        <article class="cap span-3 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          <h3>Web y SEO</h3>
+          <p>Diseño y maquetación de webs rápidas y findables: arquitectura de contenido y SEO técnico.</p>
+          <p class="cap__tools">Webflow · WordPress</p>
+        </article>
+
+        <article class="cap span-2 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg>
+          <h3>Rebranding</h3>
+          <p>Identidades que aguantan sistemas completos: estrategia, logotipo, papelería y guía de uso.</p>
+          <p class="cap__tools">Figma · Illustrator · InDesign</p>
+        </article>
+
+        <article class="cap span-2 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+          <h3>Imagen y vídeo</h3>
+          <p>Retoque profesional, etalonaje y edición cuidada al segundo.</p>
+          <p class="cap__tools">Photoshop · After Effects · Premiere</p>
+        </article>
+
+        <article class="cap span-2 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+          <h3>Editorial</h3>
+          <p>Revistas, dípticos, trípticos y catálogos: maquetación cuidada, con retícula y obsesión por el detalle.</p>
+          <p class="cap__tools">InDesign · Tipografía · Print</p>
+        </article>
+
+        <article class="cap span-3 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <h3>Marketing</h3>
+          <p>Desarrollo de campañas desde su insight hasta su cartelería y anuncios.</p>
+          <p class="cap__tools">Concept · Social</p>
+        </article>
+
+        <article class="cap span-3 reveal">
+          <svg class="cap__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          <h3>3D y Motion</h3>
+          <p>Modelado, look-dev y render de producto o arquitectura. Motion loops listos para pantallas y redes.</p>
+          <p class="cap__tools">Maya · Blender</p>
+        </article>
+
+        <!-- Banda de proceso -->
+        <div class="process span-6 reveal">
+          <h3>Proceso</h3>
+          <ul>
+            <li>01 · Concepto <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></li>
+            <li>02 · Producción <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></li>
+            <li>03 · Acabado</li>
+          </ul>
+          <p>Un único criterio visual de principio a fin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============
+         Para cambiar un proyecto: edita el título, la descripción, las
+         herramientas y las dos imágenes (img/project-0X.jpg y
+         img/project-0X-detail.jpg). Los proyectos pares van invertidos
+         (clase project--flip). -->
+    <section id="proyectos" class="projects">
+      <div class="projects__head">
+        <div>
+          <p class="eyebrow">03 · Proyectos</p>
+          <h2 class="display h2 projects__title">
+            <span class="mask"><span class="mask__in">Selección 2026</span></span>
+          </h2>
+        </div>
+        <span class="reveal projects__count">(07)</span>
+      </div>
+
+      <div class="projects__list">
+
+        <!-- PROYECTO 01 -->
+        <article id="project-01" class="project">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/01</span><span class="project__cat">UX/UI</span></div>
+                <h3 class="project__title">SOUNDSOUL</h3>
+                <p class="project__desc">Red social musical con un «radar de escucha» que avisa cuando alguien cercano con gustos afines está escuchando música, sincronizada con Spotify, Apple Music y más. Proyecto propio de principio a fin: diseño de la interfaz y prototipo interactivo en Figma, y desarrollo con Expo (React Native) para Android e iOS.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>Figma</li><li>Prototipado</li><li>Expo</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <div class="project__main" data-parallax="0.07"><img class="project-img" src="img/project-01.jpg" alt="SoundSoul" loading="lazy" draggable="false"></div>
+                <div class="project__detail project__detail--bare"><img class="project-img" src="img/project-01-detail.webp" alt="SoundSoul — pantalla de géneros" loading="lazy" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 02 -->
+        <article id="project-02" class="project project--flip">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/02</span><span class="project__cat">Marketing y branding</span></div>
+                <h3 class="project__title">Creación de marca: FERA</h3>
+                <p class="project__desc">Diseño y creación de una marca de vinos propia, con diseño de etiquetado e identidad corporativa.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>Illustrator</li><li>Photoshop</li><li>InDesign</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <div class="project__main" data-parallax="0.07"><img class="project-img" src="img/project-02.jpg" alt="FERA — creación de marca" loading="lazy" draggable="false"></div>
+                <div class="project__detail"><img class="project-img" src="img/project-02-detail.jpg" alt="FERA — etiquetas" loading="lazy" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 03 -->
+        <article id="project-03" class="project">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/03</span><span class="project__cat">Rebranding</span></div>
+                <h3 class="project__title">Rebranding Nestea</h3>
+                <p class="project__desc">Rebranding para la famosa marca Nestea, uniendo a la marca con el propio producto y sus orígenes: el té y China.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>Illustrator</li><li>InDesign</li><li>Figma</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <div class="project__main" data-parallax="0.07"><img class="project-img" src="img/project-03.jpg" alt="Rebranding Nestea" loading="lazy" draggable="false"></div>
+                <div class="project__detail"><img class="project-img" src="img/project-03-detail.jpg" alt="Rebranding Nestea — detalle" loading="lazy" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 04 -->
+        <article id="project-04" class="project project--flip">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/04</span><span class="project__cat">Motion graphics</span></div>
+                <h3 class="project__title">MOTION GRAPHICS</h3>
+                <p class="project__desc">Piezas de animación y motion graphics: un lyric video con tipografía cinética para «What You Know», de Two Door Cinema Club, y animaciones de formas y color pensadas para formato vertical, trabajadas con ritmo, easing y transiciones.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>After Effects</li><li>Premiere</li><li>Photoshop</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <!-- Fragmento de 20 s en bucle, sin sonido. Para cambiarlo: sustituye video/what-you-know-loop.mp4 y img/project-04-poster.jpg -->
+                <div class="project__main project__main--video"><video class="project-img" src="video/what-you-know-loop.mp4" poster="img/project-04-poster.jpg" muted loop autoplay playsinline preload="metadata" aria-label="Fragmento del lyric video What You Know"></video></div>
+                <div class="project__detail"><video class="project-img" src="video/formas-loop.mp4" poster="img/project-04-detail-poster.jpg" muted loop autoplay playsinline preload="metadata" aria-label="Animaciones de formas en bucle"></video></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 05 -->
+        <article id="project-05" class="project">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/05</span><span class="project__cat">Diseño editorial</span></div>
+                <h3 class="project__title">CÍNICA · REVISTA</h3>
+                <p class="project__desc">Revista propia sobre cine y música: un primer número dedicado a las bandas sonoras de John Williams. Concepto, maquetación de 24 páginas, dirección tipográfica y diseño de cubierta.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>InDesign</li><li>Photoshop</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <div class="project__main" data-parallax="0.07"><img class="project-img" src="img/project-05.jpg" alt="Cínica — doble página" loading="lazy" draggable="false"></div>
+                <div class="project__detail"><img class="project-img" src="img/project-05-detail.jpg" alt="Cínica — portada" loading="lazy" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 06 -->
+        <article id="project-06" class="project project--flip">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/06</span><span class="project__cat">3D</span></div>
+                <h3 class="project__title">SALA DEL TRONO</h3>
+                <p class="project__desc">Escena 3D de una sala del trono medieval: modelado del entorno, materiales, iluminación con fuego y recorrido de cámara hasta el trono.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>Maya</li><li>Modelado 3D</li><li>Render</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <div class="project__main project__main--video is-wide"><video class="project-img" src="video/throne-room-loop.mp4" poster="img/project-06-poster.jpg" muted loop autoplay playsinline preload="metadata" aria-label="Recorrido por la sala del trono en 3D"></video></div>
+                <div class="project__detail"><img class="project-img" src="img/project-06-detail.jpg" alt="Sala del trono — trono y estandarte" loading="lazy" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROYECTO 07 -->
+        <article id="project-07" class="project">
+          <div class="project__grid">
+            <div class="project__text">
+              <div class="reveal">
+                <div class="project__meta"><span class="project__num">/07</span><span class="project__cat">Web · UX/UI</span></div>
+                <h3 class="project__title">YAS SL · WEB CORPORATIVA</h3>
+                <p class="project__desc">Prototipo en Figma de la web de una empresa de alquiler de oficinas, locales y viviendas en el Barrio de Salamanca (Madrid). Diseño de la home a partir de plantillas de Divi adaptadas a la marca del cliente, listo para maquetarse en WordPress.</p>
+                <p class="project__toolslabel">Herramientas</p>
+                <ul class="chips"><li>Figma</li><li>Divi</li><li>Diseño web</li></ul>
+              </div>
+            </div>
+            <div class="project__media">
+              <div class="project__frame">
+                <div class="project__main" data-parallax="0.07"><img class="project-img" src="img/project-07.jpg" alt="YAS SL — home en el navegador" loading="lazy" draggable="false"></div>
+                <div class="project__detail"><img class="project-img" src="img/project-07-detail.jpg" alt="YAS SL — sección de espacios" loading="lazy" draggable="false"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO / FOOTER ============ -->
+    <footer id="contact" class="contact">
+      <p class="eyebrow">04 · Contacto</p>
+      <p class="slogan slogan--contact reveal">Mata lo genérico<i>.</i></p>
+      <h2 class="display contact__title">
+        <span class="mask"><span class="mask__in">¿TRABAJAMOS</span></span><br>
+        <span class="mask"><span class="mask__in">JUNTOS<i>?</i></span></span>
+      </h2>
+      <p class="contact__sub reveal">Cuéntame tu proyecto y te respondo en menos de 24 horas.</p>
+
+      <div class="contact__mail reveal">
+        <!-- CAMBIA ESTE EMAIL (aquí y en el href) -->
+        <a id="mailLink" href="mailto:p3mats@gmail.com" class="link-sweep">p3mats@gmail.com</a>
+        <button id="copyMail" type="button" class="btn btn--ghost btn--small spec-btn">
+          <span class="spec-btn__label">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            <span id="copyMailText">Copiar email</span>
+          </span>
+          <span class="spec-ring" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="contact__find reveal">
+        <p class="contact__findlabel">Donde encontrarme</p>
+        <ul class="socials">
+          <!-- Sustituye los # por tus enlaces reales -->
+          <li><a href="https://www.behance.net/pablomatama1" target="_blank" rel="noopener">Behance <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/pablo-mata-mart%C3%ADnez-36ba0a206/" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="contact__bar">
+        <span>Madrid, España · GMT+1 — Freelance y colaboraciones</span>
+        <span>© 2026 MATA. — Pablo Mata. Todos los derechos reservados.</span>
+        <button id="backTop" type="button">Volver arriba
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+        </button>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- Scroll suave (Lenis). Si no carga, la web funciona igual con el scroll normal. -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
